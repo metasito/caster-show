@@ -43,7 +43,7 @@ Caster Show is a browser. Like any browser it keeps things so that it is useful,
 - **Open tabs:** address and title of up to 30 tabs, so they are back after a restart. Private tabs are not kept.
 - **Cookies and website data:** what the websites you visit store, as in any browser. For private tabs they are kept in memory only and are gone when the tab closes.
 - **Settings and choices per site:** your search engine, subtitles, skip times; the sites where you turned blocking off, asked for the desktop site or hid an element.
-- **Linked Apple TVs:** the TV's name, a random identifier and a secret key, stored in the device's Keychain. The key is not synced to iCloud. The app also keeps a random identifier of its own, by which a linked TV recognises your device, and the TV you used last.
+- **Linked Apple TVs:** the TV's name, a random identifier and a secret key. The key is stored in the device's Keychain and is not synced to iCloud. The app also keeps a random identifier of its own, by which a linked TV recognises your device, and the TV you used last.
 - **Ad-blocking lists:** the downloaded lists and when they were updated.
 - **Activity log:** a list of what the app did on the pages you opened, at most 300 lines, in memory only. It is gone when the app quits.
 - **Debug log:** off by default. If you turn on Debug Mode, the app writes a log file (at most 2 MiB) that names sites but not full addresses, cookies or keys. It stays on the device unless you share it yourself, and is deleted 7 days after it was last written to once Debug Mode is off.
@@ -62,7 +62,7 @@ To check whether a video can play, and to show small pictures in your video hist
 
 ### Your TV, on your own network
 
-- **Apple TV with the Caster Show app.** Your iPhone sends the TV its name, the app's random identifier and version, and, for a video you play, its address, title, site, a picture address, your subtitle and audio preferences and the position. When a site gives the video only to the page that showed it, the page's address and the site's cookies for that video are sent too. All of this travels encrypted, only to a TV you linked, and only within your network. The TV then fetches the video from the website itself.
+- **Apple TV with the Caster Show app.** When it connects, your iPhone tells the TV its name and the app's random identifier and version; this first exchange is not encrypted. For a video you play, it sends the video's address, title, site, a picture address, your subtitle and audio preferences and the position. When a site gives the video only to the page that showed it, the page's address and the site's cookies for that video are sent too. The video's details and the cookies travel encrypted and only to a TV you linked. Everything stays within your network. The TV then fetches the video from the website itself.
 - **AirPlay.** The app hands the video to iOS, which sends it to the AirPlay device you choose. Apple's software does this.
 - **Chromecast and Google TV.** The app sends the device you choose the video's address, title and site. The Chromecast runs Google's player and fetches the video itself. See also Google below.
 - **Through the iPhone (the relay).** For some videos the iPhone fetches the video and passes it to the TV. This connection is inside your Wi-Fi and is not encrypted: someone else on the same network could see which video is passed on.
