@@ -38,15 +38,15 @@ El desarrollador es una persona física establecida en Suiza y es el responsable
 Caster Show es un navegador. Como cualquier navegador, guarda cosas para resultar útil, y las guarda en tu iPhone o iPad. Nada de esto se nos envía: no tenemos ningún servidor que pueda recibirlo.
 
 - **Páginas visitadas:** dirección, título y hora, 5.000 visitas como máximo. Las pestañas privadas nunca se registran.
-- **Vídeos reproducidos:** la dirección del vídeo, su página, el título, el punto en el que lo dejaste y dónde se reprodujo, 200 como máximo. Puedes desactivarlo en Settings → Privacy → **Save Video History**. Las pestañas privadas nunca se registran.
+- **Vídeos reproducidos:** la dirección del vídeo, su página, el título, el punto en el que lo dejaste y dónde se reprodujo, 200 como máximo. Puedes desactivarlo en Ajustes → Privacidad → **Guardar historial de vídeos**. Las pestañas privadas nunca se registran.
 - **Marcadores y favoritos:** 1.000 como máximo.
 - **Pestañas abiertas:** dirección y título de hasta 30 pestañas, para recuperarlas tras un reinicio. Las pestañas privadas no se conservan.
 - **Cookies y datos de sitios web:** lo que guardan los sitios que visitas, como en cualquier navegador. En las pestañas privadas solo están en memoria y desaparecen al cerrar la pestaña.
 - **Ajustes y decisiones por sitio:** tu buscador, los subtítulos, los tiempos de salto; los sitios en los que desactivaste el bloqueo, pediste la versión de escritorio u ocultaste un elemento.
 - **Apple TV enlazados:** el nombre del televisor, un identificador aleatorio y una clave secreta, guardados en el llavero del dispositivo. La clave no se sincroniza con iCloud. La app guarda además un identificador aleatorio propio, con el que un televisor enlazado reconoce tu dispositivo, y el último televisor utilizado.
 - **Listas de bloqueo de anuncios:** las listas descargadas y la fecha de su actualización.
-- **Registro de actividad (Activity):** una lista de lo que la app ha hecho en las páginas abiertas, 300 líneas como máximo, solo en memoria. Desaparece al cerrar la app.
-- **Registro de depuración:** desactivado por defecto. Si activas Debug Mode, la app escribe un archivo de registro (2 MiB como máximo) que nombra sitios, pero no direcciones completas, cookies ni claves. Se queda en el dispositivo mientras no lo compartas tú y, con Debug Mode desactivado, se elimina 7 días después de la última escritura.
+- **Registro de actividad:** una lista de lo que la app ha hecho en las páginas abiertas, 300 líneas como máximo, solo en memoria. Desaparece al cerrar la app.
+- **Registro de depuración:** desactivado por defecto. Si activas Modo de depuración, la app escribe un archivo de registro (2 MiB como máximo) que nombra sitios, pero no direcciones completas, cookies ni claves. Se queda en el dispositivo mientras no lo compartas tú y, con Modo de depuración desactivado, se elimina 7 días después de la última escritura.
 
 **En el Apple TV**, la app Caster Show guarda los nombres de los iPhone y iPad enlazados con sus claves secretas (en el llavero), un identificador aleatorio propio y el número de intentos de enlace fallidos. No lleva ningún historial. Los datos de un vídeo que reproduce (consulta la sección 3) se mantienen en memoria y se descartan cuando el vídeo se detiene.
 
@@ -77,7 +77,7 @@ Destinatario: Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, EE
 
 ### Las listas de bloqueo de anuncios {#lists}
 
-El bloqueador de anuncios funciona con las listas de filtros públicas EasyList y EasyList Italy. La app las descarga la primera vez que se inicia y de nuevo cuando tienen más de cuatro días, o cuando tocas Update. Como en cualquier descarga, el servidor recibe tu dirección IP y los datos técnicos de la solicitud. No se envía nada sobre lo que abres en la web.
+El bloqueador de anuncios funciona con las listas de filtros públicas EasyList y EasyList Italy. La app las descarga la primera vez que se inicia y de nuevo cuando tienen más de cuatro días, o cuando tocas «Actualizar». Como en cualquier descarga, el servidor recibe tu dirección IP y los datos técnicos de la solicitud. No se envía nada sobre lo que abres en la web.
 
 - `easylist.to`, publicado por los autores de EasyList y distribuido a través de Cloudflare, Inc. y GitHub, Inc. (EE. UU.).
 - `easylist-downloads.adblockplus.org`, gestionado por eyeo GmbH, Kunibertsgasse 10, 50668 Colonia, Alemania ([política de privacidad](https://adblockplus.org/privacy)).
@@ -114,7 +114,7 @@ Nosotros no enviamos tus datos a ningún sitio. Los destinatarios indicados en l
 
 ## 6. Cuánto tiempo se conservan los datos {#retention}
 
-- **En tu dispositivo:** hasta que los borres, dentro de los límites de la sección 2. **History → Clear** borra páginas y vídeos; también puedes borrar entradas sueltas. Al cerrar una pestaña privada se borran sus datos. Al eliminar la app se elimina todo lo que guardó, incluidas las cookies. En el Apple TV, eliminar la app borra los enlaces.
+- **En tu dispositivo:** hasta que los borres, dentro de los límites de la sección 2. **Historial → Borrar** borra páginas y vídeos; también puedes borrar entradas sueltas. Al cerrar una pestaña privada se borran sus datos. Al eliminar la app se elimina todo lo que guardó, incluidas las cookies. En el Apple TV, eliminar la app borra los enlaces.
 - **Tus correos:** hasta que tu solicitud quede resuelta y, como máximo, 12 meses después de nuestra última respuesta.
 - **Google, los servidores de las listas, GitHub y los sitios web que visitas** conservan sus datos el tiempo que indiquen sus propias políticas. eyeo indica 30 días para los registros de descargas.
 

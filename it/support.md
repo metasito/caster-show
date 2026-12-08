@@ -20,13 +20,11 @@ lead: "Come portare un video del web sulla tua TV, e cosa fare quando non funzio
 - [Contatti](#contact)
 </nav>
 
-Per ora l’app è in inglese. I nomi dei pulsanti sono riportati qui come li mostra l’app.
-
 ## Primi passi {#start}
 
-1. Apri Caster Show e vai a una pagina con un video. Scrivi l’indirizzo oppure tocca **Paste** per aprire un link che hai copiato.
+1. Apri Caster Show e vai a una pagina con un video. Scrivi l’indirizzo oppure tocca **Incolla** per aprire un link che hai copiato.
 2. Tocca il pulsante blu dei video nella barra in basso. Elenca tutti i video della pagina, con il più probabile in cima.
-3. Tocca un video per aprire il player, poi scegli sotto **Play on** dove riprodurlo: This iPhone, Apple TV, AirPlay o Chromecast.
+3. Tocca un video per aprire il player, poi scegli sotto **Riproduci su** dove riprodurlo: Questo iPhone, Apple TV, AirPlay o Chromecast.
 
 La prima volta iOS chiede se Caster Show può cercare dispositivi sulla rete locale. Tocca **Consenti**: senza questo permesso l’app non può trovare la tua TV.
 
@@ -44,13 +42,13 @@ Sull’Apple TV apri l’**App Store**, cerca **Caster Show**, scarica l’app e
 
 Con Caster Show aperta sull’Apple TV, sull’iPhone scegli uno di questi modi:
 
-- **Con il codice.** Nel player tocca **Apple TV**, poi la tua TV sotto **Add Apple TV**. La TV mostra un codice di quattro cifre. Scrivilo sull’iPhone.
-- **Con il codice QR.** Nel player tocca **Apple TV**, poi **Scan QR code or type address**, poi **Scan the QR Code on the TV**, e inquadra il codice sullo schermo della TV. Scansiona solo il codice mostrato dalla tua TV.
-- **Con l’indirizzo.** Sull’Apple TV scegli **Can't find this TV?** per vedere il suo indirizzo. Sull’iPhone scrivilo sotto **By address**.
+- **Con il codice.** Nel player tocca **Apple TV**, poi la tua TV sotto **Aggiungi Apple TV**. La TV mostra un codice di quattro cifre. Scrivilo sull’iPhone.
+- **Con il codice QR.** Nel player tocca **Apple TV**, poi **Scansiona il codice QR o digita l’indirizzo**, poi **Scansiona il codice QR sulla TV**, e inquadra il codice sullo schermo della TV. Scansiona solo il codice mostrato dalla tua TV.
+- **Con l’indirizzo.** Sull’Apple TV scegli **Non trovi questa TV?** per vedere il suo indirizzo. Sull’iPhone scrivilo sotto **Tramite indirizzo**.
 
-Puoi collegare una TV anche senza un video aperto: in **Settings → Apple TVs**, oppure con **Connect a TV** in una pagina iniziale vuota.
+Puoi collegare una TV anche senza un video aperto: in **Impostazioni → Apple TV**, oppure con **Connetti una TV** in una pagina iniziale vuota.
 
-Da quel momento l’iPhone si connette da solo. Quando una pagina ha un video e l’Apple TV è accesa, in fondo alla pagina compare una scheda **Play on** con il nome della TV: un tocco e parte.
+Da quel momento l’iPhone si connette da solo. Quando una pagina ha un video e l’Apple TV è accesa, in fondo alla pagina compare una scheda **Riproduci su** con il nome della TV: un tocco e parte.
 
 ## Riprodurre su una TV con AirPlay {#airplay}
 
@@ -70,7 +68,7 @@ Se il tuo Chromecast non compare, leggi [La TV non viene trovata](#not-found).
 
 - **Stessa rete Wi-Fi.** L’iPhone e la TV devono essere sulla stessa rete. Una rete ospiti di solito tiene separati i dispositivi: usa la rete principale per entrambi. Anche una VPN sull’iPhone può nascondere la TV: disattivala e riprova.
 - **Accesso alla rete locale.** Sull’iPhone apri **Impostazioni → Privacy e sicurezza → Rete locale** e attiva Caster Show. Consenti l’accesso anche sull’Apple TV quando te lo chiede.
-- **Apple TV.** Apri Caster Show sull’Apple TV: l’iPhone la trova solo mentre l’app è aperta lì. Se ancora non compare, collegala con il codice QR o scrivi l’indirizzo sotto **By address**. Funziona anche sulle reti in cui i dispositivi non si vedono da soli.
+- **Apple TV.** Apri Caster Show sull’Apple TV: l’iPhone la trova solo mentre l’app è aperta lì. Se ancora non compare, collegala con il codice QR o scrivi l’indirizzo sotto **Tramite indirizzo**. Funziona anche sulle reti in cui i dispositivi non si vedono da soli.
 - **Chromecast.** Alcune reti (hotel, uffici, studentati, alcune reti mesh o per ospiti) bloccano la ricerca dei Chromecast. Se nemmeno Google Home, sullo stesso iPhone, vede il Chromecast, è la rete a bloccarlo. Usa il tuo router o un hotspot, oppure un altro modo di riproduzione.
 - **Ancora niente.** Riavvia la TV e il router, poi riapri Caster Show.
 
@@ -81,21 +79,21 @@ Il player dice che cosa è successo e che cosa puoi fare. I casi più comuni:
 - **DRM.** I video protetti da DRM, come quelli dei servizi di streaming a pagamento, non possono essere riprodotti né inviati a una TV da Caster Show.
 - **Il sito rifiuta.** Alcuni siti danno il video solo al browser che ha aperto la pagina. Caster Show allora lo fa passare dall’iPhone. Se la TV non riesce comunque a riprodurlo, guardalo sull’iPhone.
 - **Il video sbagliato.** Una pagina contiene spesso più video, tra cui pubblicità. Apri l’elenco dei video e scegline un altro.
-- **Nessun video trovato.** Avvia prima il video nella pagina: alcuni siti lo caricano solo allora. Se l’elenco resta vuoto, prova **Request Desktop Website** nel menu della pagina (i tre puntini).
+- **Nessun video trovato.** Avvia prima il video nella pagina: alcuni siti lo caricano solo allora. Se l’elenco resta vuoto, prova **Richiedi sito web desktop** nel menu della pagina (i tre puntini).
 - **Il link è scaduto.** Un video aperto dalla cronologia potrebbe non esistere più al vecchio indirizzo. Caster Show riapre la pagina, così puoi avviarlo da lì.
 - **Il formato.** AirPlay e l’Apple TV riproducono HLS e MP4. DASH e WebM funzionano solo su un Chromecast.
 
 ### Attraverso l’iPhone (il relay) {#relay}
 
-Alcuni video richiedono dati che ha solo il browser, come i cookie del sito. In questi casi l’iPhone scarica il video e lo passa alla TV attraverso il tuo Wi-Fi. Il player lo indica con **through this iPhone**. Durante la riproduzione tieni Caster Show aperta e l’iPhone sulla stessa rete Wi-Fi della TV. Su un’Apple TV puoi anche scegliere **Try through this iPhone** dopo un rifiuto.
+Alcuni video richiedono dati che ha solo il browser, come i cookie del sito. In questi casi l’iPhone scarica il video e lo passa alla TV attraverso il tuo Wi-Fi. Il player lo indica con **tramite questo iPhone**. Durante la riproduzione tieni Caster Show aperta e l’iPhone sulla stessa rete Wi-Fi della TV. Su un’Apple TV puoi anche scegliere **Prova tramite questo iPhone** dopo un rifiuto.
 
 ## Il blocco della pubblicità {#blocker}
 
 Caster Show blocca pubblicità, pop-up e reindirizzamenti. Lo scudo a sinistra dell’indirizzo mostra quanti elementi sono stati bloccati nella pagina. Toccalo per:
 
-- attivare o disattivare il blocco per tutti i siti (**Block Ads & Pop-ups**) o per il sito in cui ti trovi, se non funziona con il blocco;
-- nascondere qualcosa che è passato (**Hide an Element…**, poi toccalo);
-- aggiornare le liste di filtri (**Update**).
+- attivare o disattivare il blocco per tutti i siti (**Blocca pubblicità e popup**) o per il sito in cui ti trovi, se non funziona con il blocco;
+- nascondere qualcosa che è passato (**Nascondi un elemento…**, poi toccalo);
+- aggiornare le liste di filtri (**Aggiorna**).
 
 Le liste di filtri sono EasyList ed EasyList Italy. L’app le scarica e le rinnova ogni pochi giorni. Nessun blocco ferma tutto.
 
@@ -103,7 +101,7 @@ Le liste di filtri sono EasyList ed EasyList Italy. L’app le scarica e le rinn
 
 - Nessun account, nessuna pubblicità nostra, nessuna analisi da parte nostra, nessun tracciamento.
 - Cronologia, segnalibri, pannelli e cookie restano sul tuo dispositivo. I pannelli privati non lasciano tracce.
-- Puoi disattivare **Save Video History** in Settings → Privacy e cancellare la cronologia con **History → Clear**.
+- Puoi disattivare **Salva cronologia video** in Impostazioni → Privacy e cancellare la cronologia con **Cronologia → Cancella**.
 - La fotocamera viene usata solo quando scansioni il codice della tua TV.
 
 I dettagli sono nell’[informativa sulla privacy]({% include prefix.html %}privacy/).
@@ -112,4 +110,4 @@ I dettagli sono nell’[informativa sulla privacy]({% include prefix.html %}priv
 
 Scrivi a {% include email.html %}. È utile indicare il sito, il tipo di TV e il messaggio mostrato dal player.
 
-Se ti chiediamo un log: attiva **Settings → Help → Debug Mode**, ripeti il problema, poi condividi il file dalla stessa schermata. Il log riporta i siti, non gli indirizzi completi, e non viene inviato nulla se non lo condividi tu.
+Se ti chiediamo un log: attiva **Impostazioni → Aiuto → Modalità debug**, ripeti il problema, poi condividi il file dalla stessa schermata. Il log riporta i siti, non gli indirizzi completi, e non viene inviato nulla se non lo condividi tu.

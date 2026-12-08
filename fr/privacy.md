@@ -38,15 +38,15 @@ Le développeur est un particulier établi en Suisse. Il est le responsable du t
 Caster Show est un navigateur. Comme tout navigateur, il conserve certaines choses pour être utile, et il les conserve sur votre iPhone ou iPad. Rien de tout cela ne nous est envoyé : nous n’avons aucun serveur pour le recevoir.
 
 - **Pages consultées :** adresse, titre et heure, 5 000 visites au maximum. Les onglets privés ne sont jamais enregistrés.
-- **Vidéos lues :** l’adresse de la vidéo, sa page, son titre, l’endroit où vous vous êtes arrêté et l’appareil sur lequel elle a été lue, 200 au maximum. Vous pouvez désactiver cela dans Settings → Privacy → **Save Video History**. Les onglets privés ne sont jamais enregistrés.
+- **Vidéos lues :** l’adresse de la vidéo, sa page, son titre, l’endroit où vous vous êtes arrêté et l’appareil sur lequel elle a été lue, 200 au maximum. Vous pouvez désactiver cela dans Réglages → Confidentialité → **Enregistrer l’historique des vidéos**. Les onglets privés ne sont jamais enregistrés.
 - **Signets et favoris :** 1 000 au maximum.
 - **Onglets ouverts :** l’adresse et le titre de 30 onglets au plus, pour les retrouver après un redémarrage. Les onglets privés ne sont pas conservés.
 - **Cookies et données de sites :** ce que les sites consultés enregistrent, comme dans tout navigateur. Pour les onglets privés, ils ne sont gardés qu’en mémoire et disparaissent à la fermeture de l’onglet.
 - **Réglages et choix par site :** votre moteur de recherche, les sous-titres, les durées de saut ; les sites pour lesquels vous avez désactivé le blocage, demandé la version pour ordinateur ou masqué un élément.
 - **Apple TV associées :** le nom du téléviseur, un identifiant aléatoire et une clé secrète, enregistrés dans le trousseau de l’appareil. La clé n’est pas synchronisée avec iCloud. L’app conserve aussi son propre identifiant aléatoire, grâce auquel un téléviseur associé reconnaît votre appareil, ainsi que le dernier téléviseur utilisé.
 - **Listes de blocage :** les listes téléchargées et la date de leur mise à jour.
-- **Journal d’activité (Activity) :** la liste de ce que l’app a fait sur les pages ouvertes, 300 lignes au maximum, en mémoire uniquement. Il disparaît quand l’app se ferme.
-- **Journal de débogage :** désactivé par défaut. Si vous activez Debug Mode, l’app écrit un fichier journal (2 Mio au maximum) qui mentionne des sites, mais ni adresses complètes, ni cookies, ni clés. Il reste sur l’appareil tant que vous ne le partagez pas vous-même et, une fois Debug Mode désactivé, il est supprimé 7 jours après la dernière écriture.
+- **Journal d’activité :** la liste de ce que l’app a fait sur les pages ouvertes, 300 lignes au maximum, en mémoire uniquement. Il disparaît quand l’app se ferme.
+- **Journal de débogage :** désactivé par défaut. Si vous activez Mode débogage, l’app écrit un fichier journal (2 Mio au maximum) qui mentionne des sites, mais ni adresses complètes, ni cookies, ni clés. Il reste sur l’appareil tant que vous ne le partagez pas vous-même et, une fois Mode débogage désactivé, il est supprimé 7 jours après la dernière écriture.
 
 **Sur l’Apple TV**, l’app Caster Show enregistre le nom des iPhone et iPad associés avec leurs clés secrètes (dans le trousseau), son propre identifiant aléatoire et le nombre de tentatives d’association échouées. Elle ne tient aucun historique. Les informations d’une vidéo en cours de lecture (voir section 3) sont gardées en mémoire et effacées quand la vidéo s’arrête.
 
@@ -77,7 +77,7 @@ Destinataire : Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, �
 
 ### Les listes de blocage {#lists}
 
-Le bloqueur de publicités utilise les listes de filtres publiques EasyList et EasyList Italy. L’app les télécharge au premier démarrage, puis de nouveau lorsqu’elles ont plus de quatre jours ou lorsque vous touchez Update. Comme pour tout téléchargement, le serveur reçoit votre adresse IP et les informations techniques de la requête. Rien de ce que vous consultez n’est envoyé.
+Le bloqueur de publicités utilise les listes de filtres publiques EasyList et EasyList Italy. L’app les télécharge au premier démarrage, puis de nouveau lorsqu’elles ont plus de quatre jours ou lorsque vous touchez « Mettre à jour ». Comme pour tout téléchargement, le serveur reçoit votre adresse IP et les informations techniques de la requête. Rien de ce que vous consultez n’est envoyé.
 
 - `easylist.to`, publié par les auteurs d’EasyList et distribué par Cloudflare, Inc. et GitHub, Inc. (États-Unis).
 - `easylist-downloads.adblockplus.org`, exploité par eyeo GmbH, Kunibertsgasse 10, 50668 Cologne, Allemagne ([politique de confidentialité](https://adblockplus.org/privacy)).
@@ -114,7 +114,7 @@ Nous n’envoyons nous-mêmes vos données nulle part. Les destinataires cités 
 
 ## 6. Durée de conservation {#retention}
 
-- **Sur votre appareil :** jusqu’à ce que vous les supprimiez, dans les limites indiquées à la section 2. **History → Clear** efface les pages et les vidéos ; vous pouvez aussi supprimer des entrées une à une. La fermeture d’un onglet privé efface ses données. Supprimer l’app efface tout ce qu’elle a enregistré, y compris les cookies. Sur l’Apple TV, supprimer l’app efface les associations.
+- **Sur votre appareil :** jusqu’à ce que vous les supprimiez, dans les limites indiquées à la section 2. **Historique → Effacer** efface les pages et les vidéos ; vous pouvez aussi supprimer des entrées une à une. La fermeture d’un onglet privé efface ses données. Supprimer l’app efface tout ce qu’elle a enregistré, y compris les cookies. Sur l’Apple TV, supprimer l’app efface les associations.
 - **Vos e-mails :** jusqu’au règlement de votre demande, et au plus 12 mois après notre dernière réponse.
 - **Google, les serveurs des listes, GitHub et les sites consultés** conservent leurs données aussi longtemps que le prévoient leurs propres politiques. eyeo indique 30 jours pour les journaux de téléchargement.
 

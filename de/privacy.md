@@ -38,15 +38,15 @@ Der Entwickler ist eine Privatperson mit Sitz in der Schweiz und Verantwortliche
 Caster Show ist ein Browser. Wie jeder Browser merkt er sich Dinge, damit er nützlich ist, und zwar auf deinem iPhone oder iPad. Nichts davon wird an uns gesendet: Wir haben keinen Server, der es empfangen könnte.
 
 - **Besuchte Seiten:** Adresse, Titel und Zeitpunkt, höchstens 5000 Besuche. Private Tabs werden nie aufgezeichnet.
-- **Abgespielte Videos:** die Adresse des Videos, seine Seite, der Titel, die Stelle, an der du aufgehört hast, und wo es lief, höchstens 200. Das kannst du unter Settings → Privacy → **Save Video History** ausschalten. Private Tabs werden nie aufgezeichnet.
+- **Abgespielte Videos:** die Adresse des Videos, seine Seite, der Titel, die Stelle, an der du aufgehört hast, und wo es lief, höchstens 200. Das kannst du unter Einstellungen → Datenschutz → **Videoverlauf speichern** ausschalten. Private Tabs werden nie aufgezeichnet.
 - **Lesezeichen und Favoriten:** höchstens 1000.
 - **Offene Tabs:** Adresse und Titel von bis zu 30 Tabs, damit sie nach einem Neustart wieder da sind. Private Tabs werden nicht behalten.
 - **Cookies und Websitedaten:** was die besuchten Websites speichern, wie in jedem Browser. Bei privaten Tabs liegen sie nur im Arbeitsspeicher und verschwinden, wenn der Tab geschlossen wird.
 - **Einstellungen und Entscheidungen pro Website:** deine Suchmaschine, Untertitel, Sprungzeiten sowie die Websites, bei denen du das Blockieren ausgeschaltet, die Desktop-Version verlangt oder ein Element ausgeblendet hast.
 - **Verbundene Apple TVs:** der Name des Fernsehers, eine zufällige Kennung und ein geheimer Schlüssel, gespeichert im Schlüsselbund des Geräts. Der Schlüssel wird nicht mit iCloud synchronisiert. Die App speichert ausserdem eine eigene zufällige Kennung, an der ein verbundener Fernseher dein Gerät erkennt, und den zuletzt verwendeten Fernseher.
 - **Werbeblocker-Listen:** die heruntergeladenen Listen und der Zeitpunkt der letzten Aktualisierung.
-- **Aktivitätsprotokoll (Activity):** eine Liste dessen, was die App auf den geöffneten Seiten getan hat, höchstens 300 Zeilen, nur im Arbeitsspeicher. Es verschwindet, wenn die App beendet wird.
-- **Debug-Protokoll:** standardmässig aus. Wenn du Debug Mode einschaltest, schreibt die App eine Protokolldatei (höchstens 2 MiB), die Websites nennt, aber keine vollständigen Adressen, Cookies oder Schlüssel. Sie bleibt auf dem Gerät, solange du sie nicht selbst teilst, und wird bei ausgeschaltetem Debug Mode 7 Tage nach dem letzten Eintrag gelöscht.
+- **Aktivitätsprotokoll:** eine Liste dessen, was die App auf den geöffneten Seiten getan hat, höchstens 300 Zeilen, nur im Arbeitsspeicher. Es verschwindet, wenn die App beendet wird.
+- **Debug-Protokoll:** standardmässig aus. Wenn du Debug-Modus einschaltest, schreibt die App eine Protokolldatei (höchstens 2 MiB), die Websites nennt, aber keine vollständigen Adressen, Cookies oder Schlüssel. Sie bleibt auf dem Gerät, solange du sie nicht selbst teilst, und wird bei ausgeschaltetem Debug-Modus 7 Tage nach dem letzten Eintrag gelöscht.
 
 **Auf dem Apple TV** speichert die App Caster Show die Namen der verbundenen iPhones und iPads mit ihren geheimen Schlüsseln (im Schlüsselbund), eine eigene zufällige Kennung und die Zahl fehlgeschlagener Verbindungsversuche. Einen Verlauf führt sie nicht. Die Angaben zu einem Video, das sie abspielt (siehe Abschnitt 3), liegen im Arbeitsspeicher und werden verworfen, wenn das Video endet.
 
@@ -77,7 +77,7 @@ Empfänger: Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA 
 
 ### Die Werbeblocker-Listen {#lists}
 
-Der Werbeblocker arbeitet mit den öffentlichen Filterlisten EasyList und EasyList Italy. Die App lädt sie beim ersten Start herunter und erneut, wenn sie älter als vier Tage sind oder wenn du auf Update tippst. Wie bei jedem Download erhält der Server deine IP-Adresse und technische Angaben zur Anfrage. Über das, was du im Web öffnest, wird nichts gesendet.
+Der Werbeblocker arbeitet mit den öffentlichen Filterlisten EasyList und EasyList Italy. Die App lädt sie beim ersten Start herunter und erneut, wenn sie älter als vier Tage sind oder wenn du auf «Aktualisieren» tippst. Wie bei jedem Download erhält der Server deine IP-Adresse und technische Angaben zur Anfrage. Über das, was du im Web öffnest, wird nichts gesendet.
 
 - `easylist.to`, herausgegeben von den Autoren von EasyList und ausgeliefert über Cloudflare, Inc. und GitHub, Inc. (USA).
 - `easylist-downloads.adblockplus.org`, betrieben von der eyeo GmbH, Kunibertsgasse 10, 50668 Köln, Deutschland ([Datenschutzerklärung](https://adblockplus.org/privacy)).
@@ -114,7 +114,7 @@ Wir selbst senden deine Daten nirgendwohin. Die in Abschnitt 3 genannten Empfän
 
 ## 6. Wie lange Daten aufbewahrt werden {#retention}
 
-- **Auf deinem Gerät:** bis du sie löschst, im Rahmen der Obergrenzen in Abschnitt 2. **History → Clear** löscht Seiten und Videos; auch einzelne Einträge lassen sich löschen. Das Schliessen eines privaten Tabs löscht dessen Daten. Wenn du die App löschst, wird alles gelöscht, was sie gespeichert hat, auch die Cookies. Auf dem Apple TV entfernt das Löschen der App die Verbindungen.
+- **Auf deinem Gerät:** bis du sie löschst, im Rahmen der Obergrenzen in Abschnitt 2. **Verlauf → Löschen** löscht Seiten und Videos; auch einzelne Einträge lassen sich löschen. Das Schliessen eines privaten Tabs löscht dessen Daten. Wenn du die App löschst, wird alles gelöscht, was sie gespeichert hat, auch die Cookies. Auf dem Apple TV entfernt das Löschen der App die Verbindungen.
 - **Deine E-Mails an uns:** bis dein Anliegen erledigt ist, höchstens 12 Monate nach unserer letzten Antwort.
 - **Google, die Listen-Server, GitHub und die besuchten Websites** bewahren ihre Daten so lange auf, wie es ihre eigenen Erklärungen vorsehen. eyeo nennt 30 Tage für Download-Protokolle.
 
