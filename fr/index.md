@@ -19,7 +19,7 @@ ways:
     text: "Pour les téléviseurs sans AirPlay. Touchez le bouton Cast du lecteur et choisissez votre appareil."
 ways_note: "Votre iPhone ou iPad et le téléviseur doivent être sur le même réseau Wi-Fi."
 parts:
-  - title: "Sans publicités ni pop-ups"
+  - title: "Sans publicités ni pop‑ups"
     text: "Caster Show bloque les publicités, les pop-ups et les redirections sur les pages que vous ouvrez. Ce qui reste, vous le masquez d’un toucher, et vous pouvez désactiver le blocage pour un site qui en a besoin."
   - title: "Un navigateur complet"
     text: "Onglets et onglets privés, signets, favoris et historique. « Continuer à regarder » vous ramène là où vous vous étiez arrêté, sur l’iPhone ou sur le téléviseur."

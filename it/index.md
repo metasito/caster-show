@@ -19,7 +19,7 @@ ways:
     text: "Per le TV senza AirPlay. Tocca il pulsante Cast nel player e scegli il tuo dispositivo."
 ways_note: "Il tuo iPhone o iPad e la TV devono essere sulla stessa rete Wi-Fi."
 parts:
-  - title: "Pubblicità e pop-up restano fuori"
+  - title: "Pubblicità e pop‑up restano fuori"
     text: "Caster Show blocca pubblicità, pop-up e reindirizzamenti nelle pagine che apri. Quello che resta lo nascondi con un tocco, e puoi disattivare il blocco per un sito che ne ha bisogno."
   - title: "Un browser completo"
     text: "Pannelli e pannelli privati, segnalibri, preferiti e cronologia. Con «Continua a guardare» riprendi da dove ti eri fermato, sull’iPhone o sulla TV."

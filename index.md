@@ -19,7 +19,7 @@ ways:
     text: "For TVs without AirPlay. Tap the Cast button in the player and choose your device."
 ways_note: "Your iPhone or iPad and the TV need to be on the same Wi-Fi."
 parts:
-  - title: "Ads and pop-ups stay out"
+  - title: "Ads and pop‑ups stay out"
     text: "Caster Show blocks ads, pop-ups and redirects on the pages you open. Anything left over you can hide with a tap, and you can turn blocking off for a site that needs it."
   - title: "A complete browser"
     text: "Tabs and private tabs, bookmarks, favorites and history. Continue Watching takes you back to where you stopped, on the iPhone or on the TV."
