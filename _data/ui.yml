@@ -1,0 +1,60 @@
+en:
+  name: English
+  home: Home
+  support: Support
+  privacy: Privacy
+  legal: Legal notice
+  skip: Skip to content
+  language: Language
+  menu: Pages
+  badge_alt: Download on the App Store
+  trademarks: "Apple, Apple TV, AirPlay, iPhone and iPad are trademarks of Apple Inc. App Store is a service mark of Apple Inc. Chromecast and Google TV are trademarks of Google LLC. Caster Show is not affiliated with Apple or Google."
+  no_tracking: "This website uses no cookies and no trackers."
+de:
+  name: Deutsch
+  home: Start
+  support: Support
+  privacy: Datenschutz
+  legal: Impressum
+  skip: Zum Inhalt springen
+  language: Sprache
+  menu: Seiten
+  badge_alt: Laden im App Store
+  trademarks: "Apple, Apple TV, AirPlay, iPhone und iPad sind Marken von Apple Inc. App Store ist eine Dienstleistungsmarke von Apple Inc. Chromecast und Google TV sind Marken von Google LLC. Caster Show steht in keiner Verbindung zu Apple oder Google."
+  no_tracking: "Diese Website verwendet keine Cookies und keine Tracker."
+fr:
+  name: Français
+  home: Accueil
+  support: Assistance
+  privacy: Confidentialité
+  legal: Mentions légales
+  skip: Aller au contenu
+  language: Langue
+  menu: Pages
+  badge_alt: Télécharger dans l’App Store
+  trademarks: "Apple, Apple TV, AirPlay, iPhone et iPad sont des marques d’Apple Inc. App Store est une marque de service d’Apple Inc. Chromecast et Google TV sont des marques de Google LLC. Caster Show n’est affilié ni à Apple ni à Google."
+  no_tracking: "Ce site n’utilise ni cookies ni traceurs."
+it:
+  name: Italiano
+  home: Home
+  support: Supporto
+  privacy: Privacy
+  legal: Note legali
+  skip: Vai al contenuto
+  language: Lingua
+  menu: Pagine
+  badge_alt: Scarica su App Store
+  trademarks: "Apple, Apple TV, AirPlay, iPhone e iPad sono marchi di Apple Inc. App Store è un marchio di servizio di Apple Inc. Chromecast e Google TV sono marchi di Google LLC. Caster Show non è affiliata ad Apple né a Google."
+  no_tracking: "Questo sito non usa cookie né tracker."
+es:
+  name: Español
+  home: Inicio
+  support: Soporte
+  privacy: Privacidad
+  legal: Aviso legal
+  skip: Ir al contenido
+  language: Idioma
+  menu: Páginas
+  badge_alt: Descárgalo en el App Store
+  trademarks: "Apple, Apple TV, AirPlay, iPhone y iPad son marcas comerciales de Apple Inc. App Store es una marca de servicio de Apple Inc. Chromecast y Google TV son marcas comerciales de Google LLC. Caster Show no está afiliada a Apple ni a Google."
+  no_tracking: "Este sitio web no usa cookies ni rastreadores."

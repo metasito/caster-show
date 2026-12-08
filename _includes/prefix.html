@@ -1,0 +1,1 @@
+{%- if page.lang == "en" -%}{{ "/" | relative_url }}{%- else -%}{{ "/" | append: page.lang | append: "/" | relative_url }}{%- endif -%}

@@ -1,0 +1,37 @@
+# Caster Show website. Published with GitHub Pages (Jekyll) from the main branch.
+
+# ---------------------------------------------------------------------------------------------
+# Fill these in before the app goes on the App Store. They appear on the support, privacy and
+# legal pages in every language. Nothing else in the site needs to change.
+# ---------------------------------------------------------------------------------------------
+support_email: "SUPPORT_EMAIL"        # e.g. an address used only for support
+developer_name: "DEVELOPER_NAME"      # the name as it appears on the App Store
+postal_address: "POSTAL_ADDRESS"      # street or P.O. box, postcode, town, country; one line
+
+# The App Store link of the iPhone and iPad app. While it is empty, no badge is shown.
+app_store_url: ""
+
+# The date of the privacy policy, written out for each language.
+privacy_date:
+  en: "8 December 2026"
+  de: "8. Dezember 2026"
+  fr: "8 décembre 2026"
+  it: "8 dicembre 2026"
+  es: "8 de diciembre de 2026"
+# ---------------------------------------------------------------------------------------------
+
+title: Caster Show
+baseurl: "/caster-show"
+url: "https://metasito.github.io"
+lang: en
+languages: [en, de, fr, it, es]
+
+markdown: kramdown
+kramdown:
+  auto_ids: true
+permalink: pretty
+sass:
+  style: compressed
+exclude:
+  - README.md
+  - LICENSE

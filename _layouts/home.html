@@ -1,0 +1,51 @@
+---
+layout: default
+---
+{%- assign ui = site.data.ui[page.lang] -%}
+{%- capture prefix -%}{% include prefix.html %}{%- endcapture -%}
+<section class="stage">
+  <div class="wrap stage-row">
+    <div class="stage-words">
+      <h1>{{ page.hero_title }}</h1>
+      <p class="stage-lead">{{ page.hero_lead }}</p>
+      {%- if site.app_store_url and site.app_store_url != "" %}
+      <p class="badge"><a href="{{ site.app_store_url }}"><img src="{{ '/assets/badges/' | append: page.lang | append: '.svg' | relative_url }}" alt="{{ ui.badge_alt }}" width="156" height="52"></a></p>
+      {%- endif %}
+      <p class="stage-fine">{{ page.hero_fine }}</p>
+    </div>
+    <div class="stage-art">{% include mark.html %}</div>
+  </div>
+</section>
+
+<section class="wrap block">
+  <h2>{{ page.ways_title }}</h2>
+  <ol class="ways">
+    {%- for way in page.ways %}
+    <li{% if way.tag %} class="best"{% endif %}>
+      <h3>{{ way.name }}{% if way.tag %} <span class="tag">{{ way.tag }}</span>{% endif %}</h3>
+      <p>{{ way.text }}</p>
+    </li>
+    {%- endfor %}
+  </ol>
+  <p class="note">{{ page.ways_note }}</p>
+</section>
+
+<section class="wrap block pair">
+  {%- for part in page.parts %}
+  <div>
+    <h2>{{ part.title }}</h2>
+    <p>{{ part.text }}</p>
+  </div>
+  {%- endfor %}
+</section>
+
+<section class="wrap block ends">
+  <a class="end" href="{{ prefix }}support/">
+    <strong>{{ page.support_title }}</strong>
+    <span>{{ page.support_text }}</span>
+  </a>
+  <a class="end" href="{{ prefix }}privacy/">
+    <strong>{{ page.privacy_title }}</strong>
+    <span>{{ page.privacy_text }}</span>
+  </a>
+</section>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+{%- assign ui = site.data.ui[page.lang] -%}
+{%- capture prefix -%}{% include prefix.html %}{%- endcapture -%}
+{%- assign alternates = site.pages | where: "ref", page.ref | sort: "lang" -%}
+<html lang="{{ page.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15171C" media="(prefers-color-scheme: dark)">
+<title>{% if page.ref == "home" %}Caster Show: {{ page.title }}{% else %}{{ page.title }} · Caster Show{% endif %}</title>
+<meta name="description" content="{{ page.description | escape }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+{%- for alt in alternates %}
+<link rel="alternate" hreflang="{{ alt.lang }}" href="{{ alt.url | absolute_url }}">
+{%- if alt.lang == "en" %}
+<link rel="alternate" hreflang="x-default" href="{{ alt.url | absolute_url }}">
+{%- endif %}
+{%- endfor %}
+<meta property="og:title" content="Caster Show">
+<meta property="og:description" content="{{ page.description | escape }}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:image" content="{{ '/assets/app-icon.png' | absolute_url }}">
+<link rel="icon" type="image/png" href="{{ '/assets/favicon.png' | relative_url }}">
+<link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+</head>
+<body class="page-{{ page.ref }}">
+<a class="skip" href="#content">{{ ui.skip }}</a>
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="{{ prefix }}"{% if page.ref == "home" %} aria-current="page"{% endif %}>
+      <img src="{{ '/assets/app-icon.png' | relative_url }}" alt="" width="36" height="36">
+      <span class="wordmark" translate="no">Caster <span class="show">Show</span></span>
+    </a>
+    <nav class="pages" aria-label="{{ ui.menu }}">
+      <a href="{{ prefix }}support/"{% if page.ref == "support" %} aria-current="page"{% endif %}>{{ ui.support }}</a>
+      <a href="{{ prefix }}privacy/"{% if page.ref == "privacy" %} aria-current="page"{% endif %}>{{ ui.privacy }}</a>
+    </nav>
+    <nav class="langs" aria-label="{{ ui.language }}">
+      {%- for code in site.languages -%}
+      {%- assign alt = alternates | where: "lang", code | first -%}
+      {%- if alt %}
+      <a href="{{ alt.url | relative_url }}" lang="{{ code }}" hreflang="{{ code }}" title="{{ site.data.ui[code].name }}"{% if code == page.lang %} aria-current="true"{% endif %}><abbr title="{{ site.data.ui[code].name }}">{{ code | upcase }}</abbr></a>
+      {%- endif -%}
+      {%- endfor %}
+    </nav>
+  </div>
+</header>
+<main id="content">
+{{ content }}
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <nav class="foot-links" aria-label="{{ ui.menu }}">
+      <a href="{{ prefix }}">{{ ui.home }}</a>
+      <a href="{{ prefix }}support/">{{ ui.support }}</a>
+      <a href="{{ prefix }}privacy/">{{ ui.privacy }}</a>
+      <a href="{{ prefix }}legal/">{{ ui.legal }}</a>
+    </nav>
+    <nav class="foot-langs" aria-label="{{ ui.language }}">
+      {%- for code in site.languages -%}
+      {%- assign alt = alternates | where: "lang", code | first -%}
+      {%- if alt %}
+      <a href="{{ alt.url | relative_url }}" lang="{{ code }}" hreflang="{{ code }}"{% if code == page.lang %} aria-current="true"{% endif %}>{{ site.data.ui[code].name }}</a>
+      {%- endif -%}
+      {%- endfor %}
+    </nav>
+    <p class="fine">© {{ site.time | date: "%Y" }} {{ site.developer_name }}. {{ ui.no_tracking }}</p>
+    <p class="fine">{{ ui.trademarks }}</p>
+  </div>
+</footer>
+</body>
+</html>

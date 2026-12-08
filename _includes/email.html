@@ -1,0 +1,1 @@
+{%- if site.support_email contains "@" -%}<a href="mailto:{{ site.support_email }}">{{ site.support_email }}</a>{%- else -%}<span class="placeholder">{{ site.support_email }}</span>{%- endif -%}
