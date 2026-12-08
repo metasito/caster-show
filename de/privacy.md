@@ -15,7 +15,7 @@ lead: "Für die Caster-Show-Apps auf iPhone, iPad und Apple TV und für diese We
 - Kein Konto, keine eigene Werbung, keine eigene Analyse, kein Tracking. Wir betreiben keinen Server und sehen nicht, was du im Web öffnest oder anschaust.
 - Verlauf, Lesezeichen, Tabs, Cookies und verbundene Fernseher werden nur auf deinem Gerät gespeichert.
 - Die App verbindet sich mit den Websites, die du öffnest, mit deinem Fernseher in deinem eigenen Netzwerk und mit den Servern der Werbeblocker-Listen.
-- Die App enthält die Cast-Software von Google für Chromecast. Sie sendet Diagnose- und Nutzungsdaten mit einer Gerätekennung an Google.
+- Die App enthält die Cast-Software von Google für Chromecast. Ihre Analyseprotokolle haben wir ausgeschaltet. Laut Google sendet sie weiterhin Diagnosedaten, den ungefähren Standort und, wenn die Geräteliste von Google verwendet wird, Nutzungsdaten an Google.
 - Die Kamera wird nur verwendet, um den Code auf deinem Fernseher zu scannen. Was sie sieht, wird weder gespeichert noch gesendet.
 - Wenn du uns schreibst, verwenden wir deine E-Mail nur, um dir zu antworten.
 
@@ -71,7 +71,7 @@ Für die Suche nach Fernsehern braucht die App den Zugriff auf das lokale Netzwe
 
 ### Google (die Cast-Software) {#google}
 
-Um Chromecast-Geräte zu finden und zu steuern, enthält die App für iPhone und iPad das Cast SDK von Google. Es wird beim Start der App geladen. Laut Google erfasst diese Software automatisch **Diagnose- und Leistungsdaten, den ungefähren Standort, bei jedem Hochladen von Protokollen eine Gerätekennung sowie Nutzungsdaten, wenn die Geräteliste oder die Steuerung von Google Cast verwendet wird**. Google verwendet sie, um die Zuverlässigkeit und Leistung seiner Cast-Software zu überwachen und zu verbessern. Diese Daten gehen direkt von deinem Gerät an Google. Wir erhalten sie nicht und können sie nicht einsehen. Die Apple-TV-App enthält diese Software nicht.
+Um Chromecast-Geräte zu finden und zu steuern, enthält die App für iPhone und iPad das Cast SDK von Google. Es wird beim Start der App geladen. Ihre Analyseprotokolle haben wir ausgeschaltet; das ist der Teil, der laut Google bei jedem Hochladen von Protokollen eine Gerätekennung mitsendet. Laut Google erfasst die Software weiterhin automatisch **Diagnose- und Leistungsdaten, den ungefähren Standort sowie Nutzungsdaten, wenn die Geräteliste oder die Steuerung von Google Cast verwendet wird**. Google verwendet sie, um die Zuverlässigkeit und Leistung seiner Cast-Software zu überwachen und zu verbessern. Diese Daten gehen direkt von deinem Gerät an Google. Wir erhalten sie nicht und können sie nicht einsehen. Die Apple-TV-App enthält diese Software nicht.
 
 Empfänger: Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA (für Nutzerinnen und Nutzer im Europäischen Wirtschaftsraum und in der Schweiz nennt Google die Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland, als Verantwortliche für ihre Dienste). Datenschutzerklärung von Google: [policies.google.com/privacy](https://policies.google.com/privacy?hl=de).
 

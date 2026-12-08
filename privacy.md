@@ -15,7 +15,7 @@ lead: "For the Caster Show apps on iPhone, iPad and Apple TV, and for this websi
 - No account, no ads of ours, no analytics of ours, no tracking. We run no server, and we can't see what you browse or watch.
 - Your history, bookmarks, tabs, cookies and linked TVs are stored on your device only.
 - The app connects to the websites you open, to your TV on your own network, and to the hosts of the ad-blocking lists.
-- The app contains Google's Cast software, for Chromecast. It sends diagnostic and usage data, with a device identifier, to Google.
+- The app contains Google's Cast software, for Chromecast. We turned its analytics logging off. According to Google, it still sends Google diagnostic data, approximate location and, when Google's device list is used, usage data.
 - The camera is used only to scan the code on your TV. Nothing it sees is stored or sent.
 - If you write to us, we use your e-mail only to answer you.
 
@@ -71,7 +71,7 @@ Finding TVs uses the local network permission. The names of nearby devices are u
 
 ### Google (the Cast software) {#google}
 
-To find and control Chromecast devices, the iPhone and iPad app contains Google's Cast SDK. It is loaded when the app starts. According to Google, this software automatically collects **diagnostic and performance data, approximate location, a device identifier with each log upload, and usage data when Google's Cast device list or controls are used**, and Google uses it to monitor and improve the reliability and performance of its Cast software. This data goes straight from your device to Google. We do not receive it and cannot see it. The Apple TV app does not contain this software.
+To find and control Chromecast devices, the iPhone and iPad app contains Google's Cast SDK. It is loaded when the app starts. We turned off its analytics logging, the part that according to Google sends a device identifier with each log upload. According to Google, the software still automatically collects **diagnostic and performance data, approximate location, and usage data when Google's Cast device list or controls are used**, and Google uses it to monitor and improve the reliability and performance of its Cast software. This data goes straight from your device to Google. We do not receive it and cannot see it. The Apple TV app does not contain this software.
 
 Recipient: Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA (for users in the European Economic Area and Switzerland, Google names Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland, as responsible for its services). Google's privacy policy: [policies.google.com/privacy](https://policies.google.com/privacy).
 

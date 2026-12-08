@@ -15,7 +15,7 @@ lead: "Pour les apps Caster Show sur iPhone, iPad et Apple TV, et pour ce site."
 - Pas de compte, pas de publicité de notre part, pas de mesure d’audience de notre part, pas de suivi. Nous n’exploitons aucun serveur et ne voyons pas ce que vous consultez ou regardez.
 - Votre historique, vos signets, vos onglets, vos cookies et vos téléviseurs associés sont enregistrés uniquement sur votre appareil.
 - L’app se connecte aux sites que vous ouvrez, à votre téléviseur sur votre propre réseau et aux serveurs des listes de blocage des publicités.
-- L’app contient le logiciel Cast de Google, pour Chromecast. Il envoie à Google des données de diagnostic et d’utilisation, avec un identifiant d’appareil.
+- L’app contient le logiciel Cast de Google, pour Chromecast. Nous avons désactivé sa journalisation analytique. Selon Google, il envoie tout de même à Google des données de diagnostic, la position approximative et, lorsque la liste des appareils de Google est utilisée, des données d’utilisation.
 - L’appareil photo ne sert qu’à scanner le code de votre téléviseur. Rien de ce qu’il voit n’est enregistré ni envoyé.
 - Si vous nous écrivez, nous n’utilisons votre e-mail que pour vous répondre.
 
@@ -71,7 +71,7 @@ La recherche des téléviseurs utilise l’autorisation d’accès au réseau lo
 
 ### Google (le logiciel Cast) {#google}
 
-Pour trouver et commander les appareils Chromecast, l’app pour iPhone et iPad contient le SDK Cast de Google. Il est chargé au démarrage de l’app. Selon Google, ce logiciel collecte automatiquement **des données de diagnostic et de performance, la position approximative, un identifiant d’appareil à chaque envoi de journaux, et des données d’utilisation lorsque la liste des appareils ou les commandes de Google Cast sont utilisées**. Google s’en sert pour surveiller et améliorer la fiabilité et les performances de son logiciel Cast. Ces données vont directement de votre appareil à Google. Nous ne les recevons pas et ne pouvons pas les voir. L’app Apple TV ne contient pas ce logiciel.
+Pour trouver et commander les appareils Chromecast, l’app pour iPhone et iPad contient le SDK Cast de Google. Il est chargé au démarrage de l’app. Nous avons désactivé sa journalisation analytique, la partie qui, selon Google, envoie un identifiant d’appareil à chaque envoi de journaux. Selon Google, le logiciel collecte tout de même automatiquement **des données de diagnostic et de performance, la position approximative, et des données d’utilisation lorsque la liste des appareils ou les commandes de Google Cast sont utilisées**. Google s’en sert pour surveiller et améliorer la fiabilité et les performances de son logiciel Cast. Ces données vont directement de votre appareil à Google. Nous ne les recevons pas et ne pouvons pas les voir. L’app Apple TV ne contient pas ce logiciel.
 
 Destinataire : Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, États-Unis (pour les utilisateurs de l’Espace économique européen et de la Suisse, Google désigne Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irlande, comme responsable de ses services). Politique de confidentialité de Google : [policies.google.com/privacy](https://policies.google.com/privacy?hl=fr).
 
