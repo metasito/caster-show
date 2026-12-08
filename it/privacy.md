@@ -46,7 +46,7 @@ Caster Show è un browser. Come ogni browser conserva alcune cose per essere uti
 - **Apple TV collegate:** il nome della TV, un identificativo casuale e una chiave segreta, salvati nel portachiavi del dispositivo. La chiave non viene sincronizzata con iCloud. L’app conserva inoltre un proprio identificativo casuale, con cui una TV collegata riconosce il tuo dispositivo, e l’ultima TV usata.
 - **Liste per il blocco della pubblicità:** le liste scaricate e la data dell’ultimo aggiornamento.
 - **Registro delle attività:** l’elenco di ciò che l’app ha fatto nelle pagine aperte, al massimo 300 righe, solo in memoria. Sparisce quando l’app viene chiusa.
-- **Log di debug:** disattivato per impostazione predefinita. Se attivi Modalità debug, l’app scrive un file di log (al massimo 2 MiB) che riporta i siti ma non indirizzi completi, cookie o chiavi. Resta sul dispositivo finché non lo condividi tu e, con Modalità debug disattivato, viene eliminato 7 giorni dopo l’ultima scrittura.
+- **Log di debug:** disattivato per impostazione predefinita. Se attivi la modalità debug, l’app scrive un file di log (al massimo 2 MiB) che riporta i siti ma non indirizzi completi, cookie o chiavi. Resta sul dispositivo finché non lo condividi tu e, con la modalità debug disattivata, viene eliminato 7 giorni dopo l’ultima scrittura.
 
 **Sull’Apple TV**, l’app Caster Show salva i nomi degli iPhone e iPad collegati con le loro chiavi segrete (nel portachiavi), un proprio identificativo casuale e il numero di tentativi di collegamento falliti. Non tiene alcuna cronologia. I dati di un video in riproduzione (vedi sezione 3) restano in memoria e vengono scartati quando il video si ferma.
 

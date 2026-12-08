@@ -46,7 +46,7 @@ Caster Show es un navegador. Como cualquier navegador, guarda cosas para resulta
 - **Apple TV enlazados:** el nombre del televisor, un identificador aleatorio y una clave secreta, guardados en el llavero del dispositivo. La clave no se sincroniza con iCloud. La app guarda además un identificador aleatorio propio, con el que un televisor enlazado reconoce tu dispositivo, y el último televisor utilizado.
 - **Listas de bloqueo de anuncios:** las listas descargadas y la fecha de su actualización.
 - **Registro de actividad:** una lista de lo que la app ha hecho en las páginas abiertas, 300 líneas como máximo, solo en memoria. Desaparece al cerrar la app.
-- **Registro de depuración:** desactivado por defecto. Si activas Modo de depuración, la app escribe un archivo de registro (2 MiB como máximo) que nombra sitios, pero no direcciones completas, cookies ni claves. Se queda en el dispositivo mientras no lo compartas tú y, con Modo de depuración desactivado, se elimina 7 días después de la última escritura.
+- **Registro de depuración:** desactivado por defecto. Si activas el modo de depuración, la app escribe un archivo de registro (2 MiB como máximo) que nombra sitios, pero no direcciones completas, cookies ni claves. Se queda en el dispositivo mientras no lo compartas tú y, con el modo de depuración desactivado, se elimina 7 días después de la última escritura.
 
 **En el Apple TV**, la app Caster Show guarda los nombres de los iPhone y iPad enlazados con sus claves secretas (en el llavero), un identificador aleatorio propio y el número de intentos de enlace fallidos. No lleva ningún historial. Los datos de un vídeo que reproduce (consulta la sección 3) se mantienen en memoria y se descartan cuando el vídeo se detiene.
 

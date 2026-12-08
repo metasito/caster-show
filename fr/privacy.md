@@ -46,7 +46,7 @@ Caster Show est un navigateur. Comme tout navigateur, il conserve certaines chos
 - **Apple TV associées :** le nom du téléviseur, un identifiant aléatoire et une clé secrète, enregistrés dans le trousseau de l’appareil. La clé n’est pas synchronisée avec iCloud. L’app conserve aussi son propre identifiant aléatoire, grâce auquel un téléviseur associé reconnaît votre appareil, ainsi que le dernier téléviseur utilisé.
 - **Listes de blocage :** les listes téléchargées et la date de leur mise à jour.
 - **Journal d’activité :** la liste de ce que l’app a fait sur les pages ouvertes, 300 lignes au maximum, en mémoire uniquement. Il disparaît quand l’app se ferme.
-- **Journal de débogage :** désactivé par défaut. Si vous activez Mode débogage, l’app écrit un fichier journal (2 Mio au maximum) qui mentionne des sites, mais ni adresses complètes, ni cookies, ni clés. Il reste sur l’appareil tant que vous ne le partagez pas vous-même et, une fois Mode débogage désactivé, il est supprimé 7 jours après la dernière écriture.
+- **Journal de débogage :** désactivé par défaut. Si vous activez le mode débogage, l’app écrit un fichier journal (2 Mio au maximum) qui mentionne des sites, mais ni adresses complètes, ni cookies, ni clés. Il reste sur l’appareil tant que vous ne le partagez pas vous-même et, une fois le mode débogage désactivé, il est supprimé 7 jours après la dernière écriture.
 
 **Sur l’Apple TV**, l’app Caster Show enregistre le nom des iPhone et iPad associés avec leurs clés secrètes (dans le trousseau), son propre identifiant aléatoire et le nombre de tentatives d’association échouées. Elle ne tient aucun historique. Les informations d’une vidéo en cours de lecture (voir section 3) sont gardées en mémoire et effacées quand la vidéo s’arrête.
 
