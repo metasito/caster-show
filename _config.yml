@@ -5,7 +5,7 @@
 # legal pages in every language. Nothing else in the site needs to change.
 # ---------------------------------------------------------------------------------------------
 support_email: "info@ylbermeta.ch"    # the support address, also in the app (Report a Problem) and the trader declaration
-developer_name: "DEVELOPER_NAME"      # the name as it appears on the App Store
+developer_name: "Ylber Meta"          # the name as it appears on the App Store
 postal_address: "POSTAL_ADDRESS"      # street or P.O. box, postcode, town, country; one line
 
 # The App Store link of the iPhone and iPad app. While it is empty, no badge is shown.
