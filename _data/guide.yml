@@ -1,0 +1,118 @@
+# The guide on the home and support pages: every phone with every TV. Each pair has three steps (both pages) and `more`
+# (support page only, Markdown). `soon: true` shows `soon_text` while `play_store_url` in _config.yml is empty.
+en:
+  phone_title: "Your phone"
+  tv_title: "Your TV"
+  phones:
+    - { id: iphone, name: "iPhone or iPad" }
+    - { id: android, name: "Android" }
+  tvs:
+    - { id: appletv, name: "Apple TV" }
+    - { id: googletv, name: "Google TV" }
+    - { id: chromecast, name: "Chromecast" }
+    - { id: smarttv, name: "Smart TV" }
+  soon_text: "The Android app is in preparation. This is how it will work."
+  details: "In detail"
+  full_guide: "All the details are on the support page"
+  routes:
+    - id: iphone-appletv
+      title: "iPhone or iPad with Apple TV"
+      how: "The Apple TV plays most videos by itself. Your iPhone is free, and it is the remote."
+      steps:
+        - { name: "Get the app on both", text: "Caster Show is free on the iPhone and on the Apple TV. Open it on the TV." }
+        - { name: "Link them once", text: "In the player, tap Apple TV and choose your TV. Type the four digits the TV shows." }
+        - { name: "Tap Play", text: "Open a page with a video. A card with your TV's name appears: one tap and it plays." }
+      more: |
+        You need an Apple TV with tvOS 17 or later. On it, open the **App Store**, search for **Caster Show**, download it and open it.
+
+        **Three ways to link**
+
+        - **With the code.** In the player, tap **Apple TV**, then your TV under **Add Apple TV**. Type the four digits the TV shows.
+        - **With the QR code.** Tap **Apple TV**, then **Scan QR code or type address**, then **Scan the QR Code on the TV**. Only scan the code on your own TV.
+        - **With the address.** On the Apple TV, choose **Can't find this TV?** to see its address. On the iPhone, type it under **By address**.
+
+        You can also link before you have a video: **Settings → Apple TVs**, or **Connect a TV** on an empty start page. After that the iPhone connects by itself.
+    - id: iphone-googletv
+      title: "iPhone or iPad with Google TV"
+      how: "Google TV has Google Cast built in, so there is nothing to install on the TV."
+      steps:
+        - { name: "Open a page with a video", text: "Caster Show finds the video. Tap the blue videos button to see every one on the page." }
+        - { name: "Tap Cast", text: "In the player, tap the Cast button and choose your TV." }
+        - { name: "Watch", text: "The video starts on the TV. The iPhone's volume buttons change the TV's volume." }
+      note: "Caster Show for Google TV is in preparation. With it the TV will also play videos by itself, linked with a code as on the Apple TV."
+      more: |
+        If your TV isn't in the list, see [The TV isn't found](#not-found).
+
+        Some videos reach the TV through the iPhone. For those, keep Caster Show open: see [Through the phone](#relay).
+    - id: iphone-chromecast
+      title: "iPhone or iPad with Chromecast"
+      how: "The Chromecast fetches the video from the site by itself whenever the site allows it."
+      steps:
+        - { name: "Open a page with a video", text: "Caster Show finds the video. Tap the blue videos button to see every one on the page." }
+        - { name: "Tap Cast", text: "In the player, tap the Cast button and choose your Chromecast." }
+        - { name: "Watch", text: "The video starts on the TV. The iPhone's volume buttons change the TV's volume." }
+      more: |
+        A Chromecast also plays DASH and WebM videos, which AirPlay and the Apple TV can't.
+
+        If your Chromecast isn't in the list, see [The TV isn't found](#not-found).
+    - id: iphone-smarttv
+      title: "iPhone or iPad with a smart TV"
+      how: "Many TVs from Samsung, LG, Sony and others have AirPlay built in."
+      steps:
+        - { name: "Open a page with a video", text: "Caster Show finds the video. Tap the blue videos button to see every one on the page." }
+        - { name: "Tap AirPlay", text: "In the player, tap the AirPlay button and choose your TV." }
+        - { name: "Watch", text: "The video starts on the TV. Pause, skip and seek from the iPhone." }
+      more: |
+        - If the TV isn't in the list, check that AirPlay is turned on in the TV's settings.
+        - Some videos reach the TV through the iPhone. For those, keep Caster Show open: see [Through the phone](#relay).
+        - AirPlay can't play DASH or WebM videos. A Chromecast can.
+    - id: android-appletv
+      soon: true
+      title: "Android with Apple TV"
+      how: "Yes, that works: an Android phone and an Apple TV, linked by Caster Show on both."
+      steps:
+        - { name: "Get the app on both", text: "Caster Show from Google Play on the phone, from the App Store on the Apple TV. Open it on the TV." }
+        - { name: "Link them once", text: "In the player, choose Apple TV and then your TV. Type the four digits the TV shows." }
+        - { name: "Play", text: "Open a page with a video and send it to the TV. The TV plays most videos by itself." }
+      more: |
+        You need a phone or tablet with Android 14 or later, and an Apple TV with tvOS 17 or later.
+
+        Instead of typing the code you can choose **Scan the QR code on the TV**, or type the address the TV shows under **Can't find this TV?**.
+    - id: android-googletv
+      soon: true
+      title: "Android with Google TV"
+      how: "With Caster Show on both, the TV plays most videos by itself and your phone is the remote."
+      steps:
+        - { name: "Get the app on both", text: "Caster Show from Google Play, on the phone and on the TV. Open it on the TV." }
+        - { name: "Link them once", text: "On the phone, choose your TV. Type the four digits the TV shows, or scan its QR code." }
+        - { name: "Play", text: "Open a page with a video and send it to the TV. It goes on when you leave the app." }
+      more: |
+        You need a phone or tablet with Android 14 or later. The TV or streaming box needs Google TV or Android TV, version 12 or later.
+
+        On the TV's remote, **OK** pauses and plays, **left** and **right** skip ten seconds (hold for more), and **down** leads to sound and subtitles. **Back** ends the video.
+
+        Without the app on the TV, choose **Chromecast or Google TV** on the phone: Google Cast is built in.
+    - id: android-chromecast
+      soon: true
+      title: "Android with Chromecast"
+      how: "Nothing to install on the TV. The phone can relay videos in the background too."
+      steps:
+        - { name: "Open a page with a video", text: "Caster Show finds the video and shows a card to play it." }
+        - { name: "Choose the Chromecast", text: "Under Play on, choose Chromecast or Google TV, then your device." }
+        - { name: "Watch", text: "Pause and skip from the phone's lock screen. The volume keys change the TV's volume." }
+      more: |
+        You need a phone or tablet with Android 14 or later and Google Play services.
+
+        If your Chromecast isn't in the list, see [The TV isn't found](#not-found).
+    - id: android-smarttv
+      soon: true
+      title: "Android with a smart TV"
+      how: "TVs from Samsung, LG, Sony and others can take a video over the Wi-Fi, without an app."
+      steps:
+        - { name: "Open a page with a video", text: "Caster Show finds the video and shows a card to play it." }
+        - { name: "Choose Other TVs", text: "Under Play on, choose Other TVs and then yours. Some TVs ask once whether the phone may play on them." }
+        - { name: "Watch", text: "The phone passes the video on, so keep it on the same Wi-Fi." }
+      more: |
+        You need a phone or tablet with Android 14 or later. The TV has to support DLNA, which most smart TVs do.
+
+        Which formats play depends on the TV. If yours refuses a video, **Mirror the screen** shows the whole phone on a TV with Miracast or Smart View.

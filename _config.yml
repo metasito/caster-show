@@ -11,6 +11,9 @@ postal_address: "Neugutstrasse 14A, 8304 Wallisellen, Switzerland"      # street
 # The App Store link of the iPhone and iPad app. While it is empty, no badge is shown.
 app_store_url: ""
 
+# The Google Play link of the Android and Google TV app. While it is empty, both say that they are in preparation.
+play_store_url: ""
+
 # The date of the privacy policy, written out for each language.
 privacy_date:
   en: "8 December 2026"

@@ -1,0 +1,41 @@
+{%- comment -%} Pick a phone and a TV: the beam joins them, and only that pair's steps show. No script: radio buttons and
+:has() in site.css. A browser without :has() shows every pair. `include.more` adds the details. {%- endcomment -%}
+{%- assign g = site.data.guide[page.lang] -%}
+<div class="picks">
+  <fieldset class="pick">
+    <legend>{{ g.phone_title }}</legend>
+    <div class="options">
+      {%- for p in g.phones %}
+      <label><input type="radio" name="phone" id="p-{{ p.id }}" value="{{ p.id }}"{% if forloop.first %} checked{% endif %}><span>{{ p.name }}</span></label>
+      {%- endfor %}
+    </div>
+  </fieldset>
+  <fieldset class="pick">
+    <legend>{{ g.tv_title }}</legend>
+    <div class="options">
+      {%- for t in g.tvs %}
+      <label><input type="radio" name="tv" id="t-{{ t.id }}" value="{{ t.id }}"{% if forloop.first %} checked{% endif %}><span>{{ t.name }}</span></label>
+      {%- endfor %}
+    </div>
+  </fieldset>
+</div>
+{% include scene.html %}
+<div class="routes" aria-live="polite">
+  {%- for r in g.routes %}
+  <section class="route" data-route="{{ r.id }}">
+    <h2 class="route-title">{{ r.title }}</h2>
+    <p class="route-how">{{ r.how }}</p>
+    {%- if r.soon and site.play_store_url == "" %}
+    <p class="soon">{{ g.soon_text }}</p>
+    {%- endif %}
+    <ol class="steps">
+      {%- for s in r.steps %}
+      <li><strong>{{ s.name }}</strong><span>{{ s.text }}</span></li>
+      {%- endfor %}
+    </ol>
+    {%- if r.note and site.play_store_url == "" %}
+    <p class="soon">{{ r.note }}</p>
+    {%- endif %}
+  </section>
+  {%- endfor %}
+</div>

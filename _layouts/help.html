@@ -1,0 +1,24 @@
+---
+layout: default
+---
+{%- assign g = site.data.guide[page.lang] -%}
+<section class="stage">
+  <div class="wrap guide" id="start">
+    <h1>{{ page.title }}</h1>
+    <p class="stage-lead">{{ page.lead }}</p>
+    {%- comment -%} The sections these addresses named are now in the guide. {%- endcomment -%}
+    <span id="apple-tv"></span><span id="airplay"></span><span id="chromecast"></span>
+    {% include guide.html %}
+  </div>
+</section>
+<article class="wrap prose">
+  <div class="mores">
+    {%- for r in g.routes %}
+    <section class="route" data-route="{{ r.id }}">
+      <h2>{{ g.details }}</h2>
+      {{ r.more | markdownify }}
+    </section>
+    {%- endfor %}
+  </div>
+  {{ content }}
+</article>

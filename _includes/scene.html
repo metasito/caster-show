@@ -1,0 +1,56 @@
+{%- assign tvs = "appletv,googletv,chromecast,smarttv" | split: "," -%}
+<svg class="scene" viewBox="0 0 1000 400" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="ray" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0.55"/>
+    </linearGradient>
+    <clipPath id="screen"><rect x="482" y="22" width="496" height="279" rx="6"/></clipPath>
+    <clipPath id="shot"><rect x="37" y="96" width="156" height="88"/></clipPath>
+  </defs>
+  {%- for tv in tvs %}
+  <g class="on on-{{ tv }}">
+    <polygon class="ray" points="120,352 193,322 478,305 478,18" fill="url(#ray)"/>
+  </g>
+  {%- endfor %}
+  <rect x="474" y="14" width="512" height="295" rx="12" fill="#02070C" stroke="#3B5266" stroke-width="2"/>
+  <rect x="482" y="22" width="496" height="279" rx="6" fill="#0B1D2C"/>
+  {%- for tv in tvs %}
+  <g class="on on-{{ tv }}">
+    <image class="film" href="{{ '/assets/stage/tv' | append: forloop.index | append: '.jpg' | relative_url }}" x="482" y="0" width="496" height="331" preserveAspectRatio="xMidYMid slice" clip-path="url(#screen)"/>
+  </g>
+  {%- endfor %}
+  <path d="M600 309 L584 352 M860 309 L876 352" stroke="#3B5266" stroke-width="8" stroke-linecap="round"/>
+  <path d="M440 356 H1000" stroke="#3B5266" stroke-width="2"/>
+  <g class="on on-appletv">
+    <rect x="684" y="326" width="92" height="28" rx="8" fill="#02070C" stroke="#8FA6BA" stroke-width="2"/>
+    <circle cx="730" cy="341" r="3.5" fill="#FFFFFF"/>
+  </g>
+  <g class="on on-googletv">
+    <rect x="672" y="334" width="116" height="20" rx="10" fill="#E8EEF4"/>
+    <circle cx="774" cy="344" r="3" fill="#2DD4BF"/>
+  </g>
+  <g class="on on-chromecast">
+    <path d="M730 309 V322" stroke="#8FA6BA" stroke-width="4"/>
+    <circle cx="730" cy="337" r="16" fill="#E8EEF4"/>
+    <circle cx="730" cy="337" r="4" fill="#8FA6BA"/>
+  </g>
+  <rect x="26" y="10" width="178" height="378" rx="30" fill="#02070C" stroke="#8FA6BA" stroke-width="3"/>
+  <rect x="35" y="19" width="160" height="360" rx="22" fill="#F7F9FC"/>
+  <g class="on on-iphone"><rect x="90" y="28" width="50" height="15" rx="7.5" fill="#02070C"/></g>
+  <g class="on on-android"><circle cx="115" cy="36" r="6.5" fill="#02070C"/></g>
+  <rect x="47" y="56" width="136" height="22" rx="11" fill="#E4E9F1"/>
+  <rect x="58" y="64" width="62" height="6" rx="3" fill="#8391A5"/>
+  {%- for tv in tvs %}
+  <g class="on on-{{ tv }}">
+    <image href="{{ '/assets/stage/tv' | append: forloop.index | append: '.jpg' | relative_url }}" x="35" y="88" width="160" height="107" preserveAspectRatio="xMidYMid slice" clip-path="url(#shot)"/>
+  </g>
+  {%- endfor %}
+  <rect x="47" y="200" width="120" height="10" rx="5" fill="#0E1422"/>
+  <rect x="47" y="220" width="136" height="6" rx="3" fill="#C5CEDB"/>
+  <rect x="47" y="234" width="128" height="6" rx="3" fill="#C5CEDB"/>
+  <rect x="47" y="248" width="96" height="6" rx="3" fill="#C5CEDB"/>
+  <rect x="43" y="300" width="144" height="44" rx="22" fill="#2456F5"/>
+  <polygon points="108,312 108,332 126,322" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="88" y="362" width="54" height="5" rx="2.5" fill="#0E1422"/>
+</svg>
