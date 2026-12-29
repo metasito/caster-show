@@ -9,7 +9,7 @@ description: "Chi c’è dietro Caster Show: nome, indirizzo postale e indirizzo
 
 ## Fornitore
 
-Caster Show (le app per iPhone, iPad e Apple TV e questo sito) è offerta da:
+Caster Show (le app per iPhone, iPad, Apple TV, Android e Google TV e questo sito) è offerta da:
 
 <address>
 {{ site.developer_name }}<br>

@@ -9,7 +9,7 @@ description: "Qui est derrière Caster Show : nom, adresse postale et adresse e-
 
 ## Éditeur
 
-Caster Show (les apps pour iPhone, iPad et Apple TV, ainsi que ce site) est proposé par :
+Caster Show (les apps pour iPhone, iPad, Apple TV, Android et Google TV, ainsi que ce site) est proposé par :
 
 <address>
 {{ site.developer_name }}<br>

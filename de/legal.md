@@ -9,7 +9,7 @@ description: "Wer hinter Caster Show steht: Name, Postadresse und E-Mail-Adresse
 
 ## Anbieter
 
-Caster Show (die Apps für iPhone, iPad und Apple TV sowie diese Website) wird angeboten von:
+Caster Show (die Apps für iPhone, iPad, Apple TV, Android und Google TV sowie diese Website) wird angeboten von:
 
 <address>
 {{ site.developer_name }}<br>
