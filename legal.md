@@ -9,7 +9,7 @@ description: "Who is behind Caster Show: the developer's name, postal address an
 
 ## Provider
 
-Caster Show (the apps for iPhone, iPad and Apple TV, and this website) is provided by:
+Caster Show (the apps for iPhone, iPad, Apple TV, Android and Google TV, and this website) is provided by:
 
 <address>
 {{ site.developer_name }}<br>

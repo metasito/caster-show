@@ -9,7 +9,7 @@ description: "Quién está detrás de Caster Show: nombre, dirección postal y c
 
 ## Titular
 
-Caster Show (las apps para iPhone, iPad y Apple TV, y este sitio web) es un producto de:
+Caster Show (las apps para iPhone, iPad, Apple TV, Android y Google TV, y este sitio web) es un producto de:
 
 <address>
 {{ site.developer_name }}<br>

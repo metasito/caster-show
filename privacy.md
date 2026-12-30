@@ -5,7 +5,7 @@ ref: privacy
 permalink: /privacy/
 title: "Privacy policy"
 description: "What Caster Show stores on your device, what leaves it and who receives it. No account, no analytics of ours, no tracking."
-lead: "For the Caster Show apps on iPhone, iPad and Apple TV, and for this website."
+lead: "For the Caster Show apps on iPhone, iPad, Apple TV, Android and Google TV, and for this website."
 ---
 
 <div class="glance" markdown="1">
@@ -18,6 +18,7 @@ lead: "For the Caster Show apps on iPhone, iPad and Apple TV, and for this websi
 - The app contains Google's Cast software, for Chromecast. We turned its analytics logging off. According to Google, it still sends Google diagnostic data, approximate location and, when Google's device list is used, usage data.
 - The camera is used only to scan the code on your TV. Nothing it sees is stored or sent.
 - If you write to us, we use your e-mail only to answer you.
+- On Android and Google TV a few things differ, above all what Google's software sends: see [section 11](#android).
 
 </div>
 
@@ -137,6 +138,19 @@ Caster Show is a general web browser and is not aimed at children. It gives open
 
 The link between the iPhone and the Apple TV is set up with a one-time code or QR code and is encrypted from then on. Keys are stored in the Keychain. Files with history are protected by the device's encryption. Logs never contain cookies, keys or full addresses.
 
-## 11. Changes {#changes}
+## 11. Android and Google TV {#android}
+
+Everything above also applies to the apps for Android phones, Android tablets and Google TV. Where it speaks of the iPhone, read your phone or tablet; where it speaks of the Apple TV app, read the Google TV app. This is what differs:
+
+- **Google's Cast software.** The Android phone and tablet app contains Google's Cast SDK for Android. According to Google, it collects data about interactions with Cast devices, about the device and about the app, to monitor the use and performance of the SDK and to find defects. Google states that this data is anonymous, encrypted on its way and kept only for a short time, and that neither the developer nor the user can turn the collection off or have the data deleted. The setting that turns analytics logging off, mentioned in section 3, exists only on iPhone and iPad. The software starts only on devices with Google Play services. The Google TV app does not contain it.
+- **Scanning the code.** The app has no access to the camera. When you choose to scan the code on your TV, Google's code scanner, a part of Google Play services, opens and gives the app only the text of the code. According to Google, the scanner processes the picture on the device and sends Google technical data for diagnostics and usage statistics, which can include an identifier for this installation of the app.
+- **Pages.** Web pages are shown by Android System WebView. To warn of dangerous websites it can use Google Safe Browsing, which checks addresses against lists of known threats. We asked WebView not to send its own usage statistics to Google.
+- **Smart TVs without our app (DLNA).** While the list of TVs is open, the app asks on your Wi-Fi which TVs are there. The TV you choose gets the video's title and an address on your phone, and your phone passes the video on. This connection stays inside your network and is not encrypted.
+- **Linked TVs.** When it connects, the app tells the TV the name of your phone as set in Android, a random identifier and the app's version; this first exchange is not encrypted. Everything about the video then travels encrypted, as described in section 3.
+- **The time.** For some live streams, the player asks Google's time server (`time.android.com`) for the exact time. The server receives your IP address.
+- **Where data is kept.** The keys of linked TVs and phones are encrypted with a key from the Android Keystore. The app's data is not part of Android's backup and is not copied to a new device. Uninstalling the app deletes it.
+- **Google Play.** You get the apps from Google Play, under Google's privacy policy. If you agreed on your device to share usage and diagnostic data, Google gives us crash reports and statistics in a form that does not identify you. We use no other crash or analytics service.
+
+## 12. Changes {#changes}
 
 When the app or the law changes, we update this policy and the date at the top. The current version is always on this page.

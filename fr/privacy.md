@@ -5,7 +5,7 @@ ref: privacy
 permalink: /fr/privacy/
 title: "Politique de confidentialité"
 description: "Ce que Caster Show enregistre sur votre appareil, ce qui en sort et qui le reçoit. Pas de compte, pas de mesure d’audience de notre part, pas de suivi."
-lead: "Pour les apps Caster Show sur iPhone, iPad et Apple TV, et pour ce site."
+lead: "Pour les apps Caster Show sur iPhone, iPad, Apple TV, Android et Google TV, et pour ce site."
 ---
 
 <div class="glance" markdown="1">
@@ -18,6 +18,7 @@ lead: "Pour les apps Caster Show sur iPhone, iPad et Apple TV, et pour ce site."
 - L’app contient le logiciel Cast de Google, pour Chromecast. Nous avons désactivé sa journalisation analytique. Selon Google, il envoie tout de même à Google des données de diagnostic, la position approximative et, lorsque la liste des appareils de Google est utilisée, des données d’utilisation.
 - L’appareil photo ne sert qu’à scanner le code de votre téléviseur. Rien de ce qu’il voit n’est enregistré ni envoyé.
 - Si vous nous écrivez, nous n’utilisons votre e-mail que pour vous répondre.
+- Sur Android et Google TV, certains points diffèrent, surtout ce qu’envoie le logiciel de Google : voir la [section 11](#android).
 
 </div>
 
@@ -137,6 +138,19 @@ Caster Show est un navigateur web généraliste et ne s’adresse pas aux enfant
 
 La liaison entre l’iPhone et l’Apple TV est établie à l’aide d’un code à usage unique ou d’un code QR et est chiffrée dès ce moment. Les clés sont enregistrées dans le trousseau. Les fichiers d’historique sont protégés par le chiffrement de l’appareil. Les journaux ne contiennent jamais de cookies, de clés ni d’adresses complètes.
 
-## 11. Modifications {#changes}
+## 11. Android et Google TV {#android}
+
+Tout ce qui précède vaut aussi pour les apps pour téléphones Android, tablettes Android et Google TV. Quand il est question de l’iPhone, lisez votre téléphone ou votre tablette ; quand il est question de l’app sur Apple TV, lisez l’app sur Google TV. Voici ce qui diffère :
+
+- **Le logiciel Cast de Google.** L’app pour téléphones et tablettes Android contient le SDK Cast de Google pour Android. Selon Google, il collecte des données sur les interactions avec les appareils Cast, sur l’appareil et sur l’app, afin de surveiller l’utilisation et les performances du SDK et de détecter des défauts. Google indique que ces données sont anonymes, chiffrées pendant leur transmission et conservées peu de temps, et que ni le développeur ni l’utilisateur ne peuvent désactiver la collecte ou faire supprimer les données. Le réglage qui désactive la journalisation analytique, mentionné dans la section 3, n’existe que sur iPhone et iPad. Le logiciel ne démarre que sur les appareils dotés des services Google Play. L’app pour Google TV ne le contient pas.
+- **Scanner le code.** L’app n’a pas accès à la caméra. Quand vous choisissez de scanner le code affiché sur votre télé, le lecteur de codes de Google, qui fait partie des services Google Play, s’ouvre et ne remet à l’app que le texte du code. Selon Google, ce lecteur traite l’image sur l’appareil et envoie à Google des données techniques à des fins de diagnostic et de statistiques d’utilisation, qui peuvent comprendre un identifiant de cette installation de l’app.
+- **Les pages.** Les pages web sont affichées par Android System WebView. Pour signaler les sites dangereux, il peut utiliser la navigation sécurisée de Google (Safe Browsing), qui compare les adresses à des listes de menaces connues. Nous avons demandé à WebView de ne pas envoyer ses propres statistiques d’utilisation à Google.
+- **Les Smart TV sans notre app (DLNA).** Tant que la liste des téléviseurs est ouverte, l’app demande sur votre réseau Wi-Fi quels téléviseurs sont présents. Celui que vous choisissez reçoit le titre de la vidéo et une adresse sur votre téléphone, et votre téléphone lui transmet la vidéo. Cette connexion reste dans votre réseau et n’est pas chiffrée.
+- **Les téléviseurs associés.** Quand elle se connecte, l’app indique au téléviseur le nom de votre téléphone tel qu’il est réglé dans Android, un identifiant aléatoire et la version de l’app ; ce premier échange n’est pas chiffré. Tout ce qui concerne la vidéo est ensuite chiffré, comme décrit dans la section 3.
+- **L’heure.** Pour certains flux en direct, le lecteur demande l’heure exacte au serveur de temps de Google (`time.android.com`). Ce serveur reçoit votre adresse IP.
+- **Où les données sont conservées.** Les clés des téléviseurs et téléphones associés sont chiffrées avec une clé de l’Android Keystore. Les données de l’app ne font pas partie de la sauvegarde d’Android et ne sont pas copiées sur un nouvel appareil. Désinstaller l’app les supprime.
+- **Google Play.** Vous obtenez les apps sur Google Play, selon la politique de confidentialité de Google. Si vous avez accepté sur votre appareil de partager des données d’utilisation et de diagnostic, Google nous transmet des rapports de plantage et des statistiques sous une forme qui ne vous identifie pas. Nous n’utilisons aucun autre service de rapports de plantage ou de mesure d’audience.
+
+## 12. Modifications {#changes}
 
 Lorsque l’app ou le droit évolue, nous mettons à jour cette politique et la date indiquée en haut. La version en vigueur se trouve toujours sur cette page.

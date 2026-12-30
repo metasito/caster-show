@@ -5,7 +5,7 @@ ref: privacy
 permalink: /de/privacy/
 title: "Datenschutzerklärung"
 description: "Was Caster Show auf deinem Gerät speichert, was es verlässt und wer es erhält. Kein Konto, keine eigene Analyse, kein Tracking."
-lead: "Für die Caster-Show-Apps auf iPhone, iPad und Apple TV und für diese Website."
+lead: "Für die Caster-Show-Apps auf iPhone, iPad, Apple TV, Android und Google TV und für diese Website."
 ---
 
 <div class="glance" markdown="1">
@@ -18,6 +18,7 @@ lead: "Für die Caster-Show-Apps auf iPhone, iPad und Apple TV und für diese We
 - Die App enthält die Cast-Software von Google für Chromecast. Ihre Analyseprotokolle haben wir ausgeschaltet. Laut Google sendet sie weiterhin Diagnosedaten, den ungefähren Standort und, wenn die Geräteliste von Google verwendet wird, Nutzungsdaten an Google.
 - Die Kamera wird nur verwendet, um den Code auf deinem Fernseher zu scannen. Was sie sieht, wird weder gespeichert noch gesendet.
 - Wenn du uns schreibst, verwenden wir deine E-Mail nur, um dir zu antworten.
+- Auf Android und Google TV ist einiges anders, vor allem was die Software von Google sendet: siehe [Abschnitt 11](#android).
 
 </div>
 
@@ -137,6 +138,19 @@ Caster Show ist ein allgemeiner Webbrowser und richtet sich nicht an Kinder. Die
 
 Die Verbindung zwischen iPhone und Apple TV wird mit einem einmaligen Code oder QR-Code eingerichtet und ist von da an verschlüsselt. Schlüssel liegen im Schlüsselbund. Dateien mit dem Verlauf sind durch die Verschlüsselung des Geräts geschützt. Protokolle enthalten nie Cookies, Schlüssel oder vollständige Adressen.
 
-## 11. Änderungen {#changes}
+## 11. Android und Google TV {#android}
+
+Alles oben Gesagte gilt auch für die Apps für Android-Handys, Android-Tablets und Google TV. Wo vom iPhone die Rede ist, ist dein Handy oder Tablet gemeint; wo von der App auf dem Apple TV die Rede ist, die App auf Google TV. Das ist anders:
+
+- **Die Cast-Software von Google.** Die App für Android-Handys und -Tablets enthält das Cast SDK von Google für Android. Laut Google erfasst es Daten über die Interaktion mit Cast-Geräten, über das Gerät und über die App, um Nutzung und Leistung des SDK zu überwachen und Fehler zu finden. Google gibt an, dass diese Daten anonym sind, verschlüsselt übertragen und nur kurz aufbewahrt werden und dass weder der Entwickler noch die Nutzerinnen und Nutzer die Erfassung abschalten oder die Daten löschen lassen können. Die in Abschnitt 3 erwähnte Einstellung, die Analyseprotokolle ausschaltet, gibt es nur auf iPhone und iPad. Die Software startet nur auf Geräten mit Google Play-Diensten. Die App für Google TV enthält sie nicht.
+- **Den Code scannen.** Die App hat keinen Zugriff auf die Kamera. Wenn du den Code auf deinem Fernseher scannen willst, öffnet sich der Code-Scanner von Google, ein Teil der Google Play-Dienste, und gibt der App nur den Text des Codes. Laut Google verarbeitet der Scanner das Bild auf dem Gerät und sendet technische Daten für Diagnose und Nutzungsstatistik an Google; dazu kann eine Kennung dieser Installation der App gehören.
+- **Webseiten.** Webseiten zeigt Android System WebView an. Um vor gefährlichen Websites zu warnen, kann es Google Safe Browsing verwenden, das Adressen mit Listen bekannter Bedrohungen vergleicht. Wir haben WebView angewiesen, keine eigenen Nutzungsstatistiken an Google zu senden.
+- **Smart-TVs ohne unsere App (DLNA).** Solange die Liste der Fernseher offen ist, fragt die App in deinem WLAN, welche Fernseher da sind. Der gewählte Fernseher erhält den Titel des Videos und eine Adresse auf deinem Handy, und dein Handy reicht das Video weiter. Diese Verbindung bleibt in deinem Netzwerk und ist nicht verschlüsselt.
+- **Gekoppelte Fernseher.** Beim Verbinden teilt die App dem Fernseher den in Android eingestellten Namen deines Handys, eine zufällige Kennung und die Version der App mit; dieser erste Austausch ist nicht verschlüsselt. Alles, was das Video betrifft, wird danach verschlüsselt übertragen, wie in Abschnitt 3 beschrieben.
+- **Die Uhrzeit.** Bei manchen Livestreams fragt der Player den Zeitserver von Google (`time.android.com`) nach der genauen Zeit. Der Server erhält deine IP-Adresse.
+- **Wo Daten liegen.** Die Schlüssel gekoppelter Fernseher und Handys sind mit einem Schlüssel aus dem Android Keystore verschlüsselt. Die Daten der App sind nicht Teil der Android-Sicherung und werden nicht auf ein neues Gerät übertragen. Wenn du die App deinstallierst, werden sie gelöscht.
+- **Google Play.** Du beziehst die Apps aus Google Play; dafür gilt die Datenschutzerklärung von Google. Wenn du auf deinem Gerät zugestimmt hast, Nutzungs- und Diagnosedaten zu teilen, gibt uns Google Absturzberichte und Statistiken in einer Form, die dich nicht identifiziert. Einen anderen Absturz- oder Analysedienst verwenden wir nicht.
+
+## 12. Änderungen {#changes}
 
 Wenn sich die App oder das Recht ändert, passen wir diese Erklärung und das Datum oben an. Die aktuelle Fassung steht immer auf dieser Seite.
