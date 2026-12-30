@@ -154,3 +154,71 @@ img, svg { max-width: 100%; height: auto; }
   .top nav, .foot nav, .skip { display: none; }
   .stage { background: none; color: #000; }
 }
+
+/* The guide: pick a phone and a TV, and the beam joins them (_includes/guide.html) */
+.guide { padding-block: clamp(2.5rem, 6vw, 4.5rem) clamp(2.5rem, 6vw, 4rem); }
+.guide .stage-lead { max-width: 52ch; margin-bottom: 2.25rem; }
+.guide .stage-fine { margin-top: 2rem; }
+.guide a { color: #8FEBDD; }
+.guide :focus-visible { outline-color: #FFFFFF; }
+.page-support .guide h1 { font-size: clamp(2rem, 4.5vw, 3rem); }
+.picks { display: grid; grid-template-columns: auto auto; justify-content: space-between; gap: 1.25rem 2rem; }
+.pick { border: 0; margin: 0; padding: 0; min-width: 0; }
+.pick legend { padding: 0; margin-bottom: 0.5rem; color: #9FB0C3; font-size: 0.9375rem; }
+.options { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.options label { position: relative; cursor: pointer; }
+.options input { position: absolute; inset: 0; opacity: 0; margin: 0; width: 100%; height: 100%; cursor: pointer; }
+.options span { display: block; padding: 0.6rem 1.1rem; border-radius: 999px; border: 1.5px solid #4A6278; color: #FFFFFF; font-weight: 600; }
+.options input:hover + span { border-color: #9FB0C3; }
+.options input:checked + span { background: #2DD4BF; border-color: #2DD4BF; color: #05201C; }
+.options input:focus-visible + span { outline: 3px solid #FFFFFF; outline-offset: 3px; }
+.scene { display: block; width: 100%; margin-block: 1.75rem 1.5rem; }
+.route-title { font-size: 1.5rem; margin: 0 0 0.35rem; }
+.route-how { margin: 0; color: #D5DEEA; font-size: 1.125rem; max-width: 60ch; }
+.steps { list-style: none; counter-reset: step; margin: 1.5rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem 2.25rem; }
+.steps li { counter-increment: step; padding-left: 2.6rem; position: relative; }
+.steps li::before { content: counter(step); position: absolute; left: 0; top: 0; width: 1.75rem; height: 1.75rem; border-radius: 50%; border: 1.5px solid #2DD4BF; color: #2DD4BF; font-weight: 700; font-size: 0.9375rem; line-height: 1.6rem; text-align: center; }
+.steps strong { display: block; font-size: 1.125rem; margin-bottom: 0.2rem; }
+.steps span { color: #C3CFDC; }
+.soon { margin: 1rem 0 0; padding-left: 1rem; border-left: 3px solid #F5B942; color: #FBE3B0; max-width: 66ch; }
+
+@supports selector(:has(*)) {
+  .route, .scene .on { display: none; }
+  body:has(#p-iphone:checked) .on-iphone, body:has(#p-android:checked) .on-android,
+  body:has(#t-appletv:checked) .on-appletv, body:has(#t-googletv:checked) .on-googletv,
+  body:has(#t-chromecast:checked) .on-chromecast, body:has(#t-smarttv:checked) .on-smarttv { display: inline; }
+  body:has(#p-iphone:checked):has(#t-appletv:checked) [data-route="iphone-appletv"],
+  body:has(#p-iphone:checked):has(#t-googletv:checked) [data-route="iphone-googletv"],
+  body:has(#p-iphone:checked):has(#t-chromecast:checked) [data-route="iphone-chromecast"],
+  body:has(#p-iphone:checked):has(#t-smarttv:checked) [data-route="iphone-smarttv"],
+  body:has(#p-android:checked):has(#t-appletv:checked) [data-route="android-appletv"],
+  body:has(#p-android:checked):has(#t-googletv:checked) [data-route="android-googletv"],
+  body:has(#p-android:checked):has(#t-chromecast:checked) [data-route="android-chromecast"],
+  body:has(#p-android:checked):has(#t-smarttv:checked) [data-route="android-smarttv"] { display: block; }
+}
+@supports not selector(:has(*)) {
+  .picks { display: none; }
+  .route { margin-bottom: 2.5rem; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .ray { animation: beam 0.45s ease-out both; }
+  .film { animation: film 0.6s 0.3s ease-out both; }
+  @keyframes film { from { opacity: 0; } to { opacity: 1; } }
+}
+
+.block .table { overflow-x: auto; }
+.apps { border-collapse: collapse; width: 100%; }
+.apps th, .apps td { text-align: left; vertical-align: top; padding: 0.85rem 1.5rem 0.85rem 0; border-bottom: 1px solid var(--line); }
+.apps thead th { color: var(--muted); font-size: 0.9375rem; font-weight: 500; }
+.apps tbody th { font-weight: 650; }
+.mores h2 { border-top: 0; padding-top: 0; margin-top: 0; }
+.mores { margin-bottom: 2.5rem; }
+
+@media (max-width: 52rem) {
+  .picks, .steps { grid-template-columns: 1fr; justify-content: start; }
+  .apps thead { position: absolute; clip-path: inset(50%); }
+  .apps tr { display: block; padding-block: 0.9rem; border-bottom: 1px solid var(--line); }
+  .apps th, .apps td { display: block; padding: 0; border: 0; }
+  .apps td { color: var(--muted); }
+}
+@media print { .picks, .scene { display: none; } .stage { background: none; } .stage * { color: #000 !important; } }

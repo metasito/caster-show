@@ -1,0 +1,49 @@
+---
+layout: default
+---
+{%- assign ui = site.data.ui[page.lang] -%}
+{%- assign g = site.data.guide[page.lang] -%}
+{%- capture prefix -%}{% include prefix.html %}{%- endcapture -%}
+<section class="stage">
+  <div class="wrap guide">
+    <h1>{{ page.hero_title }}</h1>
+    <p class="stage-lead">{{ page.hero_lead }}</p>
+    {%- if site.app_store_url and site.app_store_url != "" %}
+    <p class="badge"><a href="{{ site.app_store_url }}"><img src="{{ '/assets/badges/' | append: page.lang | append: '.svg' | relative_url }}" alt="{{ ui.badge_alt }}" width="156" height="52"></a></p>
+    {%- endif %}
+    {% include guide.html %}
+    <p class="stage-fine"><a href="{{ prefix }}support/">{{ g.full_guide }}</a></p>
+  </div>
+</section>
+
+<section class="wrap block">
+  <h2>{{ page.apps_title }}</h2>
+  <div class="table"><table class="apps">
+    <thead><tr>{% for h in page.apps_head %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead>
+    <tbody>
+      {%- for app in page.apps %}
+      <tr>
+        <th scope="row">{{ app.name }}</th>
+        <td>{{ app.needs }}</td>
+        <td>{{ app.does }}</td>
+        <td>{% if app.store == "google" and site.play_store_url == "" %}{{ page.apps_soon }}{% elsif app.store == "google" %}<a href="{{ site.play_store_url }}">Google Play</a>{% elsif site.app_store_url != "" %}<a href="{{ site.app_store_url }}">App Store</a>{% else %}App Store{% endif %}</td>
+      </tr>
+      {%- endfor %}
+    </tbody>
+  </table></div>
+  <p class="note">{{ page.apps_note }}</p>
+</section>
+
+<section class="wrap block pair">
+  {%- for part in page.parts %}
+  <div>
+    <h2>{{ part.title }}</h2>
+    <p>{{ part.text }}</p>
+  </div>
+  {%- endfor %}
+</section>
+
+<section class="wrap block ends">
+  <a class="end" href="{{ prefix }}support/"><strong>{{ page.support_title }}</strong><span>{{ page.support_text }}</span></a>
+  <a class="end" href="{{ prefix }}privacy/"><strong>{{ page.privacy_title }}</strong><span>{{ page.privacy_text }}</span></a>
+</section>
